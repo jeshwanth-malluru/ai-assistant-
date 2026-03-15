@@ -1,0 +1,34 @@
+# ═══════════════════════════════════════════════════════
+#  ANU AI ASSISTANT — Python Dependencies
+# ═══════════════════════════════════════════════════════
+#
+#  Install all dependencies:
+#      pip install -r requirements.txt
+#
+#  Note: PyAudio may require special installation on Windows.
+#  If pip install fails, try:
+#      pip install pipwin
+#      pipwin install pyaudio
+#
+# ═══════════════════════════════════════════════════════
+
+# ── UI Framework ────────────────────────────────────────
+PyQt5>=5.15.0
+
+# ── Voice Recognition ──────────────────────────────────
+SpeechRecognition>=3.10.0
+
+# ── Microphone Input (required by SpeechRecognition) ───
+PyAudio>=0.2.14
+
+# ── Text-to-Speech (Female Voice) ──────────────────────
+pyttsx3>=2.90
+
+# ── HTTP Requests (for Ollama API) ─────────────────────
+ requests>=2.31.0
+
+# ── Wikipedia Search ───────────────────────────────────
+wikipedia>=1.4.0
+
+# ── Google Gemini AI (Cloud AI Brain) ───────────────────
+google-genai>=1.0.0
